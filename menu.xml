@@ -3,7 +3,7 @@
   <shop>
     <name>Smoke Industry</name>
     <categories>
-      <category id="1">Кальянная карта</category>
+      <category id="1">Паровые коктейли</category>
       <category id="2">Мясные закуски</category>
       <category id="3">Снеки</category>
       <category id="4">Сладкое</category>
@@ -15,13 +15,13 @@
     </categories>
     <offers>
       <offer id="101" available="true">
-        <name>Кальян</name>
+        <name>Паровой коктейль</name>
         <price>1700</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
       </offer>
       <offer id="102" available="true">
-        <name>Кальян премиум</name>
+        <name>Паровой коктейль премиум</name>
         <price>2000</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>

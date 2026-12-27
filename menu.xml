@@ -1,3 +1,376 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog>
+  <shop>
+    <name>Smoke Industry</name>
+    <categories>
+      <category id="1">Паровые коктейли</category>
+      <category id="2">Мясные закуски</category>
+      <category id="3">Снеки</category>
+      <category id="4">Сладкое</category>
+      <category id="9">Кофе</category>
+      <category id="6">Лимонады</category>
+      <category id="7">Вода</category>
+      <category id="8">Газированные напитки</category>
+      <category id="10">Пиво и сидр</category>
+      <category id="5">Улуны</category>
+      <category id="11">Зелёный чай</category>
+      <category id="12">Чёрный чай</category>
+      <category id="13">Красный чай</category>
+      <category id="14">Пуэр</category>
+      <category id="15">Травяные и фруктовые чаи</category>
+      <category id="16">Гречишный чай и ройбос</category>
+    </categories>
+    <offers>
+      <offer id="101" available="true">
+        <name>Паровой коктейль</name>
+        <price>1700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="102" available="true">
+        <name>Паровой коктейль премиум</name>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="103" available="true">
+        <name>Перезабив чаши</name>
+        <price>1400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="201" available="true">
+        <name>Мясо гуся, 50 г</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="202" available="true">
+        <name>Мясо оленя, 100 г</name>
+        <price>450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="203" available="true">
+        <name>Балык из курицы, 50 г</name>
+        <price>250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="204" available="true">
+        <name>Балык из курицы, 100 г</name>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="301" available="true">
+        <name>Чипсы в ассортименте, 70 г</name>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="302" available="true">
+        <name>Арахис солёный, 50 г</name>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="303" available="true">
+        <name>Арахис солёный, 100 г</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="304" available="true">
+        <name>Ореховый микс, 75 г</name>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="305" available="true">
+        <name>Фисташки, 50 г</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="306" available="true">
+        <name>Фисташки, 100 г</name>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="307" available="true">
+        <name>Крекер солёный, 50 г</name>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="308" available="true">
+        <name>Крекер солёный, 100 г</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="401" available="true">
+        <name>Печенье в ассортименте, 95 г</name>
+        <price>250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="402" available="true">
+        <name>Банановые чипсы, 75 г</name>
+        <price>250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="403" available="true">
+        <name>Шоколад, 70 г</name>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="901" available="true">
+        <name>Капучино</name>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+      </offer>
+      <offer id="902" available="true">
+        <name>Эспрессо</name>
+        <price>180</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+      </offer>
+      <offer id="601" available="true">
+        <name>Ананас — лемонграсс, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="602" available="true">
+        <name>Ананас — лемонграсс, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="603" available="true">
+        <name>Ежевика — гранат, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="604" available="true">
+        <name>Ежевика — гранат, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="605" available="true">
+        <name>Фуджи — сакура, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="606" available="true">
+        <name>Фуджи — сакура, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="607" available="true">
+        <name>Тибетская ромашка — помело, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="608" available="true">
+        <name>Тибетская ромашка — помело, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="609" available="true">
+        <name>Кактус — ренет, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="610" available="true">
+        <name>Кактус — ренет, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="611" available="true">
+        <name>Жасмин — бузина, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="612" available="true">
+        <name>Жасмин — бузина, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="613" available="true">
+        <name>Чёрная смородина — вереск, 0,5 л</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="614" available="true">
+        <name>Чёрная смородина — вереск, 1 л</name>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+      </offer>
+      <offer id="701" available="true">
+        <name>Мевер газированная, 0,5 л</name>
+        <price>180</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+      </offer>
+      <offer id="702" available="true">
+        <name>Мевер негазированная, 0,5 л</name>
+        <price>180</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+      </offer>
+      <offer id="801" available="true">
+        <name>Adrenaline, 330 мл</name>
+        <price>220</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+      </offer>
+      <offer id="802" available="true">
+        <name>Dr. Pepper, 330 мл</name>
+        <price>220</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+      </offer>
+      <offer id="803" available="true">
+        <name>Кола, 330 мл</name>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+      </offer>
+      <offer id="1001" available="true">
+        <name>Корона, 355 мл</name>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+      </offer>
+      <offer id="1002" available="true">
+        <name>Швацбир, 500 мл</name>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+      </offer>
+      <offer id="1003" available="true">
+        <name>Сидр «Дальняя дача №2», 500 мл</name>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+      </offer>
+      <offer id="1004" available="true">
+        <name>Сидр «Рояль», 750 мл</name>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+      </offer>
+      <offer id="1005" available="true">
+        <name>Майселс Вайс безалкогольное, 500 мл</name>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+      </offer>
+      <offer id="502" available="true">
+        <name>Те Гуань Инь</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="503" available="true">
+        <name>Да Хун Пао</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="504" available="true">
+        <name>Габа Алишань</name>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="508" available="true">
+        <name>Молочный улун «Най Сян»</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="509" available="true">
+        <name>Улун «Малиновый сорбет»</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="510" available="true">
+        <name>Улун «Клубника со сливками»</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+      </offer>
+      <offer id="505" available="true">
+        <name>Зелёные иглы</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+      </offer>
+      <offer id="507" available="true">
+        <name>Сенча</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+      </offer>
+      <offer id="511" available="true">
+        <name>Моли Хуа Ча с жасмином</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+      </offer>
+      <offer id="506" available="true">
+        <name>Эрл Грей</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+      </offer>
+      <offer id="512" available="true">
+        <name>Ассам, крупнолистовой</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+      </offer>
+      <offer id="513" available="true">
+        <name>Таёжный сбор</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+      </offer>
+      <offer id="514" available="true">
+        <name>Брызги шампанского</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+      </offer>
+      <offer id="515" available="true">
+        <name>Апельсин с имбирём</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+      </offer>
+      <offer id="516" available="true">
+        <name>Дянь Хун</name>
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>13</categoryId>

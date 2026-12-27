@@ -1,46 +1,55 @@
-<?xml version='1.0' encoding='utf-8'?>
-<yml_catalog>
-  <shop>
-    <name>Smoke Industry</name>
-    <categories>
-      <category id="1">Паровые коктейли</category>
-      <category id="2">Мясные закуски</category>
-      <category id="3">Снеки</category>
-      <category id="4">Сладкое</category>
-      <category id="9">Кофе</category>
-      <category id="6">Лимонады</category>
-      <category id="7">Вода</category>
-      <category id="8">Газированные напитки</category>
-      <category id="10">Пиво и сидр</category>
-      <category id="5">Улуны</category>
-      <category id="11">Зелёный чай</category>
-      <category id="12">Чёрный чай</category>
-      <category id="13">Красный чай</category>
-      <category id="14">Пуэр</category>
-      <category id="15">Травяные и фруктовые чаи</category>
-      <category id="16">Гречишный чай и ройбос</category>
-    </categories>
-    <offers>
-      <offer id="101" available="true">
-        <name>Паровой коктейль</name>
-        <price>1700</price>
+        <price>550</price>
         <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
+        <categoryId>13</categoryId>
       </offer>
-      <offer id="102" available="true">
-        <name>Паровой коктейль премиум</name>
-        <price>2000</price>
+      <offer id="501" available="true">
+        <name>Шу Пуэр</name>
+        <price>550</price>
         <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
+        <categoryId>14</categoryId>
       </offer>
-      <offer id="103" available="true">
-        <name>Перезабив чаши</name>
-        <price>1400</price>
+      <offer id="517" available="true">
+        <name>Шен Пуэр</name>
+        <price>550</price>
         <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
+        <categoryId>14</categoryId>
       </offer>
-      <offer id="201" available="true">
-        <name>Мясо гуся, 50 г</name>
-        <price>300</price>
+      <offer id="518" available="true">
+        <name>Лимон с имбирём</name>
+        <price>550</price>
         <currencyId>RUB</currencyId>
-        <categoryId>2</categoryId>
+        <categoryId>15</categoryId>
+      </offer>
+      <offer id="519" available="true">
+        <name>Спокойной ночи со зверобоем</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>15</categoryId>
+      </offer>
+      <offer id="520" available="true">
+        <name>Малина с мятой</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>15</categoryId>
+      </offer>
+      <offer id="521" available="true">
+        <name>Фруктовый чай с арбузом</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>15</categoryId>
+      </offer>
+      <offer id="522" available="true">
+        <name>Клубничный поцелуй, гречишный чай</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>16</categoryId>
+      </offer>
+      <offer id="523" available="true">
+        <name>Ройбос классический</name>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>16</categoryId>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
